@@ -1,0 +1,21 @@
+
+Classification Report:
+
+              precision    recall  f1-score   support
+
+         app       0.00      0.00      0.00       193
+    cosmetic       0.68      0.87      0.76       150
+     fashion       0.80      0.85      0.82       158
+      mobile       0.21      0.85      0.33        46
+
+    accuracy                           0.55       547
+   macro avg       0.42      0.64      0.48       547
+weighted avg       0.44      0.55      0.48       547
+
+
+--- EXPERIMENT RESULTS ---
+Text: Sản phẩm này dùng rất tốt, tôi rất hài lòng. | Predicted: mobile
+Text: Giao hàng quá chậm, đóng gói sơ sài. | Predicted: cosmetic
+Text: Chất lượng bình thường, không quá đặc sắc. | Predicted: mobile
+Text: Thái độ nhân viên phục vụ rất kém. | Predicted: mobile
+------------------------------

@@ -1,0 +1,40 @@
+Building vocab from: /kaggle/working/data/train_word.json
+File JsonL
+Vocab size: 4741
+Num tags: 20
+Loading data from: /kaggle/working/data/train_word.json
+File JsonL
+Loading data from: /kaggle/working/data/dev_word.json
+File JsonL
+Loading data from: /kaggle/working/data/test_word.json
+File JsonL
+
+Classification Report:
+
+                       precision    recall  f1-score   support
+
+                B-AGE       0.70      0.83      0.76       582
+               B-DATE       0.78      0.82      0.80      1654
+             B-GENDER       0.87      0.94      0.90       462
+                B-JOB       0.64      0.51      0.57       173
+           B-LOCATION       0.77      0.78      0.78      4441
+               B-NAME       0.82      0.40      0.54       318
+       B-ORGANIZATION       0.74      0.76      0.75       771
+         B-PATIENT_ID       0.76      0.79      0.77      2005
+B-SYMPTOM_AND_DISEASE       0.85      0.77      0.81      1136
+     B-TRANSPORTATION       0.72      0.47      0.57       193
+                I-AGE       0.00      0.00      0.00         6
+               I-DATE       0.76      0.82      0.79      1750
+                I-JOB       0.50      0.04      0.08       114
+           I-LOCATION       0.77      0.61      0.68      4918
+               I-NAME       0.00      0.00      0.00        13
+       I-ORGANIZATION       0.70      0.65      0.68      2014
+         I-PATIENT_ID       0.00      0.00      0.00        27
+I-SYMPTOM_AND_DISEASE       0.79      0.59      0.68      1486
+     I-TRANSPORTATION       0.92      0.17      0.29        69
+                    O       0.94      0.97      0.96     63546
+
+             accuracy                           0.90     85678
+            macro avg       0.65      0.55      0.57     85678
+         weighted avg       0.90      0.90      0.90     85678
+
